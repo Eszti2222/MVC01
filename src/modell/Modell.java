@@ -4,7 +4,7 @@ package modell;
 public class Modell {
     private String adat;
     
-    public Modell() {
+    public Modell(String adat) {
         this.adat=adat;
     }
 
